@@ -1,14 +1,25 @@
 import { useEffect, useState } from "react";
 import "./Billeterie.css";
 import End from "../Component/End";
-import team from "../Pic/newteam.webp";
 import violon from "../Pic/violon.webp";
+import xmas from "../Pic/posterxmas.webp";
 
 /* =========================
    EVENTS DATA (hors composant)
 ========================= */
 
-const EVENTS = [];
+const EVENTS = [
+  {
+    id: 1,
+    image: xmas,
+    link: "https://www.helloasso.com/associations/poly-r",
+    title: "Concert de Noël",
+    date: "Vendredi 18 décembre 2026",
+    hour: "20h",
+    description: "Église de Civens (42)",
+    price: "Réservation en ligne",
+  },
+];
 
 /* =========================
    COMPONENT
@@ -66,9 +77,8 @@ const Billeterie = () => {
           <div className="bill animate-on-scroll">
             <h1>Billetterie</h1>
 
-            {/* <p className="bill-desc animate-on-scroll">
-              Réservez votre place{" "}
-              Réservez vos places en ligne via{" "}
+            <p className="bill-desc animate-on-scroll">
+              Réservez votre place en ligne via{" "}
               <a
                 href="https://www.helloasso.com/associations/poly-r"
                 target="_blank"
@@ -76,15 +86,25 @@ const Billeterie = () => {
               >
                 <strong>HelloAsso</strong>
               </a>{" "}
-              en cliquant sur la vignette ci-dessous
-            </p> */}
+              <br /> ou en cliquant sur la vignette ci-dessous
+            </p>
 
             {/* COMING SOON */}
             <div className="event-container animate-on-scroll">
               <div className="coming-soon"></div>
             </div>
 
-            <div className="tarif animate-on-scroll"></div>
+            <div className="tarif animate-on-scroll">
+              <p>
+                <strong>Tarif plein : 18 €</strong>
+              </p>
+              <p>
+                <strong>Tarif réduit : 10 €</strong>
+              </p>
+              <p>
+                <strong>Tarif enfant : Gratuit (-12 ans)</strong>
+              </p>
+            </div>
           </div>
 
           {/* EVENTS */}

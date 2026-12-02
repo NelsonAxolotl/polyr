@@ -8,17 +8,13 @@ import "./Accueil.css";
 import presse from "../Pic/presse.webp";
 import bastien50 from "../Pic/bastien502.webp";
 import newop from "../Pic/newteam.webp";
-import newcalendar from "../Pic/automne.webp";
+import newcalendar from "../Pic/posterxmas.webp";
 import poly5 from "../Pic/poly5.webp";
 import groupeaccueil from "../Pic/newteam2.webp";
 import polypress from "../Pic/polysup.webp";
 import pays from "../Pic/lepays.png";
 import progres from "../Pic/progres.png";
-import loire from "../Pic/loire.png";
-import dispensable from "../Pic/dispensable.png";
-import nyons from "../Pic/nyons.png";
 import salaise from "../Pic/salaise.png";
-import urfe from "../Pic/urfe.png";
 import dauphine from "../Pic/dauphine.png";
 
 const ImageOverlay = ({ image, onClose }) => (
@@ -114,7 +110,7 @@ const Accueil = () => {
           <h3>Actu</h3>
 
           <div className="split animate-on-scroll">
-            <p>Opéramobil&apos; 3 replay d'automne 🍁</p>
+            <p>Automne 🍁</p>
           </div>
 
           <div className="pic-opera-acc animate-on-scroll">
@@ -152,7 +148,9 @@ const Accueil = () => {
         <div className="allpresspoly animate-on-scroll">
           <div className="pressbastien animate-on-scroll">
             <section className="presse animate-on-scroll">
-              <p>Bastien & Bastienne</p>
+              <Link to="/spectacles#bastien">
+                <p>Bastien & Bastienne</p>
+              </Link>
             </section>
 
             <section className="article animate-on-scroll">
@@ -169,7 +167,9 @@ const Accueil = () => {
 
           <div className="pressopera animate-on-scroll">
             <section className="presse animate-on-scroll">
-              <p>Opéramobil&apos;</p>
+              <Link to="/spectacles#opera">
+                <p>Opéramobil&apos;</p>
+              </Link>
             </section>
 
             <section className="article animate-on-scroll">
@@ -210,19 +210,6 @@ const Accueil = () => {
               }
             />
 
-            {/* <img
-              src={loire}
-              alt="Loire"
-              width="120"
-              height="60"
-              onClick={() =>
-                window.open(
-                  "https://www.loiretourisme.com/en/get-out-and-move/agenda/all-the-agenda/operamobil-2026-concert-saint-etienne-le-molard-en-6192895/",
-                  "_blank",
-                )
-              }
-            /> */}
-
             <img
               src={salaise}
               alt="Salaise"
@@ -236,44 +223,6 @@ const Accueil = () => {
               }
             />
 
-            {/* <img
-              src={nyons}
-              alt="Nyons"
-              width="120"
-              height="60"
-              onClick={() =>
-                window.open(
-                  "https://www.nyons.com/agenda/operamobil/",
-                  "_blank",
-                )
-              }
-            /> */}
-
-            {/* <img
-              src={dispensable}
-              alt="Dispensable"
-              width="120"
-              height="60"
-              onClick={() =>
-                window.open(
-                  "https://www.magindispensable.fr/operamobil/",
-                  "_blank",
-                )
-              }
-            /> */}
-
-            {/* <img
-              src={urfe}
-              alt="Bâtie d'Urfé"
-              width="120"
-              height="60"
-              onClick={() =>
-                window.open(
-                  "https://www.batiedurfe.fr/jcms/98149_DBEvenement/en/concert-operamobil-2026?portal=lw_1395701 ",
-                  "_blank",
-                )
-              }
-            /> */}
             <img
               src={dauphine}
               alt="Le dauphiné libéré"

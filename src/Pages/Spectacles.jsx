@@ -4,6 +4,7 @@ import { useLocation } from "react-router-dom";
 import End from "../Component/End";
 import Gallery from "../Component/Gallery";
 import Gallery2 from "../Component/Gallery2";
+import Galleryxmas from "../Component/Galleryxmas";
 import "./Spectacles.css";
 
 import opera from "../Pic/opera.webp";
@@ -11,7 +12,8 @@ import bastien from "../Pic/bastien.webp";
 import bastienne from "../Pic/bastienne.webp";
 import dolls2 from "../Pic/dolls2.webp";
 import openew from "../Pic/newteam.webp";
-import newcalendar from "../Pic/automne.webp";
+import newcalendar from "../Pic/posterxmas.webp";
+import xmas from "../Pic/xmas.webp";
 
 const Spectacles = () => {
   const location = useLocation();
@@ -46,6 +48,7 @@ const Spectacles = () => {
   }, []);
 
   /* ---------------- HASH SCROLL ---------------- */
+  /* ---------------- HASH SCROLL ---------------- */
   useEffect(() => {
     if (!location.hash) return;
 
@@ -53,20 +56,17 @@ const Spectacles = () => {
 
     const timer = setTimeout(() => {
       const el = document.getElementById(hash);
-      if (!el) return;
-      const offset = hash === "opera" ? 100 : 5;
 
-      const top = el.getBoundingClientRect().top + window.scrollY - offset;
-
-      window.scrollTo({
-        top,
-        behavior: "smooth",
-      });
+      if (el) {
+        el.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        });
+      }
     }, 500);
 
     return () => clearTimeout(timer);
   }, [location.pathname, location.hash]);
-
   return (
     <>
       <main className="show">
@@ -154,17 +154,7 @@ const Spectacles = () => {
         <div className="photos">
           <p>© photographe Camille Montana</p>
         </div>
-        <div className="dates animate-on-scroll">
-          <h3>Automne 2026</h3>
-          <img
-            src={newcalendar}
-            alt="dates passées"
-            width="530px"
-            height="530px"
-            onClick={() => handleImageClick(newcalendar)}
-            loading="lazy"
-          />
-        </div>
+
         {/* ---------------- BASTIEN ---------------- */}
         <div
           id="bastien"
@@ -228,6 +218,66 @@ const Spectacles = () => {
           <h2>Galerie</h2>
         </div>
         <Gallery />
+        <div className="photos2">
+          <p>© photographe Camille Montana</p>
+        </div>
+
+        {/* ---------------- POLY XMAS ---------------- */}
+        <div id="poly-xmas" className="showplus1 animate-on-scroll">
+          <h2>Poly Xmas</h2>
+
+          <p className="animate-on-scroll">
+            <span>Poly Xmas</span> est un duo composé de deux Opéramobiliennes
+            qui explore un répertoire aux tendances jazz & swing, en passant par
+            la mélodie française et les musiques de film.
+            <br />
+            Alba Cantuern est à la contrebasse, à la guitare et au cor, tandis
+            que Roxane Macaudière est au piano jazz et à la voix lyrique & jazz.
+            <br />À elles deux, elles forment un véritable orchestre !
+          </p>
+
+          <div className="pic-opera poly-xmas-poster animate-on-scroll">
+            <img
+              src={newcalendar}
+              alt="Affiche du spectacle Poly Xmas"
+              width="530"
+              height="530"
+              onClick={() => handleImageClick(newcalendar)}
+              loading="lazy"
+            />
+            <img
+              src={xmas}
+              alt="Affiche du spectacle Poly Xmas"
+              width="530"
+              height="530"
+              onClick={() => handleImageClick(newcalendar)}
+              loading="lazy"
+            />
+          </div>
+
+          <h3>Les artistes du duo</h3>
+
+          {[
+            { id: "alba", name: "Alba Cantuern" },
+            { id: "roxane", name: "Roxane Macaudière" },
+          ].map((a) => (
+            <h4 key={a.id}>
+              <Link to={`/lacie#${a.id}`} className="disable-mobile-link">
+                {a.name}
+              </Link>
+            </h4>
+          ))}
+        </div>
+
+        {/* ---------------- GALERIE POLY XMAS ---------------- */}
+        <div className="gall animate-on-scroll">
+          <h2>Galerie</h2>
+        </div>
+
+        <Galleryxmas />
+        <div className="photos2">
+          <p>© photographe Camille Montana</p>
+        </div>
       </main>
 
       {/* ---------------- PIC 20 (IMPORTANT INCHANGÉ) ---------------- */}

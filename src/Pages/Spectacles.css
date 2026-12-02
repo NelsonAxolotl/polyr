@@ -35,7 +35,7 @@ body {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  padding: 0 20px 20px;
+  padding: 0 20px 80px;
 }
 
 /* =========================
@@ -46,7 +46,7 @@ body {
   font-family: Matemasie, sans-serif;
   font-size: 5rem;
   font-weight: bold;
-  padding-top: 230px;
+  padding-top: 180px;
   text-align: center;
   color: rgba(255, 255, 255, 1);
   text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
@@ -62,6 +62,10 @@ body {
   flex-direction: column;
   align-items: center;
   margin-bottom: 50px;
+}
+
+.showplus1 {
+  margin-top: 100px;
 }
 
 .showplus h2,
@@ -195,7 +199,7 @@ body {
   flex-direction: column;
   align-items: center;
   margin-bottom: 80px;
-  margin-top: 50px;
+  margin-top: 150px;
 }
 
 .dates h3 {
@@ -205,6 +209,31 @@ body {
   padding: 15px;
   border-radius: 5px;
   margin: 30px 0;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Titre du concert */
+.dates h4 {
+  color: bisque;
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin: 10px 0 20px;
+  text-align: center;
+}
+
+/* Description */
+.dates p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+  text-align: justify;
+  margin-top: 30px;
+  margin-bottom: 40px;
+  line-height: 24px;
+  background: rgba(237, 235, 235, 1);
+  border-radius: 10px;
+  padding: 20px;
+  border: 2px solid bisque;
   text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
 }
 
@@ -256,6 +285,17 @@ body {
   margin-top: -10px;
 }
 
+.photos2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.photos2 p {
+  color: white;
+  margin-top: -80px;
+}
+
 /* =========================
    OVERLAY (corrigé duplication)
 ========================= */
@@ -274,21 +314,35 @@ body {
    HASH OFFSET
 ========================= */
 
-#bastien,
-#opera,
-#roxane,
-#herve,
-#thomas,
 #melusine,
 #alba,
-#fumi,
 #yuku {
   scroll-margin-top: 300px;
 }
 
+#thomas {
+  scroll-margin-top: 350px;
+}
+
+#herve {
+  scroll-margin-top: 250px;
+}
+#roxane {
+  scroll-margin-top: 220px;
+}
+
 #nathan,
-#galtier {
+#galtier,
+#fumi {
   scroll-margin-top: 330px;
+}
+
+#bastien {
+  scroll-margin-top: 100px;
+}
+
+#opera {
+  scroll-margin-top: 80px;
 }
 
 /* =========================
@@ -320,6 +374,10 @@ body {
     font-size: 4.2rem;
   }
 
+  .showplus1 {
+    margin-top: -20px;
+  }
+
   .showplus h2,
   .showplus1 h2,
   .gall h2 {
@@ -338,12 +396,20 @@ body {
   .dates img:hover {
     transform: none;
   }
+
+  .photos {
+    margin-bottom: 20px;
+  }
 }
 
 @media (max-width: 768px) {
+  .show {
+    padding-bottom: 50px;
+  }
+
   .show-titre h1 {
-    font-size: 3.4rem;
-    padding-top: 210px;
+    font-size: 3rem;
+    padding-top: 160px;
   }
 
   .showplus h2,
@@ -363,7 +429,7 @@ body {
   }
 
   .showplus1 {
-    margin-top: -20px;
+    margin-top: 0px;
   }
 
   .gall h2 {
@@ -422,13 +488,13 @@ body {
     pointer-events: none;
     transition: none;
   }
+
+  .photos {
+    margin-bottom: 40px;
+  }
 }
 
 @media (max-width: 480px) {
-  .show-titre h1 {
-    font-size: 2.8rem;
-  }
-
   .showplus h2,
   .showplus1 h2,
   .gall h2 {

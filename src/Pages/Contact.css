@@ -52,7 +52,7 @@
 }
 
 .show-titre2 h1 {
-  padding-top: 210px;
+  padding-top: 180px;
   text-align: center;
   color: var(--color-white);
   font-family: Matemasie, sans-serif;
@@ -271,8 +271,8 @@
   }
 
   .show-titre2 h1 {
-    padding-top: 200px;
-    font-size: 3.2rem;
+    padding-top: 180px;
+    font-size: 3rem;
   }
 
   .resa-h2 h2 {
@@ -332,8 +332,7 @@
   }
 
   .show-titre2 h1 {
-    padding-top: 120px;
-    font-size: 2.6rem;
+    padding-top: 80px;
   }
 
   .resa-h2 h2 {

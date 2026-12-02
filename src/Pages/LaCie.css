@@ -38,7 +38,7 @@ body {
   font-family: Matemasie, sans-serif; /* Police du titre */
   font-size: 5rem; /* Taille de la police */
   font-weight: bold; /* Poids de la police */
-  padding-top: 210px; /* Espacement supérieur */
+  padding-top: 160px; /* Espacement supérieur */
   text-align: center; /* Alignement du texte au centre */
   color: rgba(255 255 255 / 100%); /* Couleur du texte */
   margin-bottom: 20px; /* Marge inférieure */
@@ -501,7 +501,7 @@ body {
   }
 
   .cie h1 {
-    font-size: 3.4rem; /* Réduction de la taille de la police */
+    font-size: 3rem; /* Réduction de la taille de la police */
     margin-top: -30px; /* Marge supérieure négative */
   }
 

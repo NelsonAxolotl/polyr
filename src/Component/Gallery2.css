@@ -27,7 +27,6 @@ body {
   object-fit: cover;
   border-radius: 10px;
   display: block;
-  cursor: pointer;
 }
 
 /* Position images spécifiques */

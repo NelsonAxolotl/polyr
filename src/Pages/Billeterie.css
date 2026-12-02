@@ -38,7 +38,7 @@ body {
 }
 
 .bill h1 {
-  padding-top: 230px;
+  padding-top: 180px;
   margin-bottom: 50px;
   color: var(--color-white);
   text-align: center;
@@ -89,13 +89,18 @@ body {
 ========================= */
 
 .tarif {
-  margin-top: 30px;
+  margin-top: 20px;
   margin-bottom: 50px;
   color: var(--color-white);
   text-align: center;
   font-size: 1.4rem;
   font-weight: 500;
   line-height: 1.8;
+}
+
+.tarif p {
+  margin: 5px 0;
+  font-size: 1.1rem;
 }
 
 /* =========================
@@ -276,13 +281,11 @@ body {
 /* Mobiles larges */
 @media screen and (max-width: 768px) {
   .bill h1 {
-    padding-top: 200px;
-    margin-bottom: 40px;
-    font-size: 3.2rem;
+    padding-top: 180px;
+    font-size: 3rem;
   }
 
   .bill-desc {
-    padding: 0 15px;
     font-size: 1.1rem;
     line-height: 1.5;
   }
@@ -351,8 +354,7 @@ body {
   }
 
   .bill h1 {
-    padding-top: 120px;
-    font-size: 2.5rem;
+    padding-top: 80px;
   }
 
   .bill-desc {
@@ -365,6 +367,7 @@ body {
 
   .tarif {
     font-size: 1rem;
+    margin-top: -80px;
   }
 
   .event-card {
@@ -386,6 +389,14 @@ body {
 
   .coming-soon h2 {
     font-size: 1.5rem;
+  }
+
+  .coming-soon2 h3 {
+    font-size: 1.8rem;
+  }
+
+  .coming-soon2 P {
+    margin-top: -20px;
   }
 
   .pic500 {

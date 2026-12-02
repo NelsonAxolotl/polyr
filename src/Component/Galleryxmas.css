@@ -1,0 +1,52 @@
+.gallery-xmas-container {
+  width: 60%;
+  margin: 0 auto 80px;
+  padding: 20px;
+  background: #7531a5;
+  position: relative;
+  border-radius: 5px;
+}
+
+.gallery-xmas-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gallery-xmas-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+}
+
+.gallery-xmas-container .slick-dots li button:before {
+  color: white;
+  opacity: 1;
+}
+
+.gallery-xmas-container .slick-dots li.slick-active button:before {
+  color: white;
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .gallery-xmas-container {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 60px;
+  }
+
+  .gallery-xmas-image {
+    height: 350px;
+    object-position: center 25%;
+  }
+
+  .gallery-xmas-container .slick-prev,
+  .gallery-xmas-container .slick-next {
+    display: none !important;
+  }
+}

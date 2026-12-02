@@ -36,7 +36,7 @@
   text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
   font-family: Matemasie, sans-serif;
   font-size: 5rem;
-  padding-top: 230px;
+  padding-top: 180px;
   font-weight: bold;
   color: rgba(255 255 255 / 100%);
 }
@@ -482,13 +482,13 @@
   }
 
   .tittle-poly h1 {
-    font-size: 3.4rem;
-    padding-top: 250px;
+    font-size: 3rem;
+    padding-top: 160px;
     margin-top: -20px;
   }
 
   .tittle-poly h2 {
-    font-size: 3.4rem;
+    font-size: 3rem;
   }
 
   .poly-intro {
@@ -562,7 +562,7 @@
   }
 
   .actu h3 {
-    margin-top: 20px;
+    margin-top: 80px;
     font-size: 3rem;
   }
 
@@ -605,6 +605,10 @@
     transition: none;
   }
 
+  .pic-opera-acc {
+    margin-top: 0;
+  }
+
   .poly-pic img:hover,
   .pic-opera-acc img:hover,
   .article img:hover {
@@ -626,5 +630,13 @@
 
   .pressopera {
     margin-top: 40px;
+  }
+
+  .split p {
+    font-size: 1.5rem;
+  }
+
+  .split2 p {
+    font-size: 1.2rem;
   }
 }
