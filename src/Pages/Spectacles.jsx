@@ -224,10 +224,10 @@ const Spectacles = () => {
 
         {/* ---------------- POLY XMAS ---------------- */}
         <div id="poly-xmas" className="showplus1 animate-on-scroll">
-          <h2>Poly Xmas</h2>
+          <h2>Les MalPoly</h2>
 
           <p className="animate-on-scroll">
-            <span>Poly Xmas</span> est un duo composé de deux Opéramobiliennes
+            <span>Les MalPoly</span> est un duo composé de deux Opéramobiliennes
             qui explore un répertoire aux tendances jazz & swing, en passant par
             la mélodie française et les musiques de film.
             <br />
